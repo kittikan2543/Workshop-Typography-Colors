@@ -1,0 +1,44 @@
+* {
+  font-family: sans-serif;
+}
+
+body {
+  margin: 48px;
+  color: #111827;
+  background-clip: #ebeff3;
+  border: 1px solid slategray;
+  padding: 16px 16px;
+  border-radius: 15px;
+}
+
+.post {
+  max-width: 640px;
+}
+
+.category {
+  margin: 0 0 12px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2563eb;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 36px;
+  font-weight: 700;
+  /* line-height: 1.2; */
+  color: #0f172a;
+}
+
+.meta {
+  margin: 0 0 12px;
+  color: #64748b;
+}
+
+.lead {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #334155;
+}
